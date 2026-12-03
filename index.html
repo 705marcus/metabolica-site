@@ -18,14 +18,12 @@
           "legalName": "Metabolica Inc.",
           "url": "https://www.metabolica.life/",
           "logo": "https://www.metabolica.life/logo/wordmark.svg",
-          "email": "hello@metabolica.life",
-          "founder": {
-            "@type": "Person",
-            "name": "Dr. Steve Rallis",
-            "honorificSuffix": "DC, ND",
-            "jobTitle": "Founder and Chief Medical Officer",
-            "url": "https://www.metabolica.life/about.html"
-          },
+          "email": "info@metabolica.life",
+          "founder": [
+            { "@type": "Person", "name": "Dr. Steve Rallis", "honorificSuffix": "DC, ND", "jobTitle": "Co-Founder and Chief Medical Officer", "url": "https://www.metabolica.life/our-story.html#steve-rallis" },
+            { "@type": "Person", "name": "Nick Rallis", "jobTitle": "Co-Founder, Operations, Legal and Finance", "url": "https://www.metabolica.life/our-story.html#nick-rallis" },
+            { "@type": "Person", "name": "Marcus Rallis", "jobTitle": "Co-Founder, Brand, Growth and A.I.", "url": "https://www.metabolica.life/our-story.html#marcus-rallis" }
+          ],
           "description": "Metabolica makes a medical food formulated for the metabolic demands of cancer patients during treatment and recovery."
         },
         {
@@ -1273,6 +1271,20 @@
             .cta-card-number { font-size: clamp(2rem, 10vw, 3rem); }
         }
     </style>
+    <style>
+        /* Link from the homepage story to the Our Story page */
+        .story-watch-link {
+            display: inline-flex; align-items: center; gap: 0.75rem; margin-top: 1.75rem;
+            font-family: var(--font-body, 'Helvetica Neue', Helvetica, Arial, sans-serif);
+            font-size: 0.82rem; font-weight: 600; letter-spacing: 0.02em;
+            color: #153556; text-decoration: none; transition: opacity 0.2s ease;
+        }
+        .story-watch-link:hover { opacity: 0.6; }
+        .story-watch-icon {
+            width: 38px; height: 38px; border-radius: 50%; background: #153556; color: #fff;
+            display: grid; place-items: center; padding-left: 2px; flex-shrink: 0;
+        }
+    </style>
 </head>
 <body>
 
@@ -1282,7 +1294,7 @@
 
         <ul class="nav-center">
             <li><a href="science.html">Science</a></li>
-            <li><a href="about.html">About Us</a></li>
+            <li><a href="our-story.html">Our Story</a></li>
             <li><a href="ingredients.html">Ingredients</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -1298,7 +1310,7 @@
 
     <div class="mobile-menu" id="mobileMenu">
         <a href="science.html" onclick="closeMobileMenu()">Science</a>
-        <a href="about.html" onclick="closeMobileMenu()">About Us</a>
+        <a href="our-story.html" onclick="closeMobileMenu()">Our Story</a>
         <a href="ingredients.html" onclick="closeMobileMenu()">Ingredients</a>
         <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
         <a href="waitlist.html" onclick="closeMobileMenu()">Join Waitlist &rarr;</a>
@@ -1322,8 +1334,8 @@
         <div class="product-wrap">
             <div class="product-container">
                 <picture>
-                    <source srcset="images/Hero-Product.webp" type="image/webp">
-                    <img src="images/Hero-Product.png" width="1448" height="1086" fetchpriority="high" decoding="async" alt="Metabolica medical food box, vanilla flavor, 14 sachets. Advanced nutrition for supportive oncology.">
+                    <source srcset="images/Hero-Product-v2.webp" type="image/webp">
+                    <img src="images/Hero-Product-v2.jpg" width="1448" height="1086" fetchpriority="high" decoding="async" alt="Metabolica medical food box, vanilla flavor, 14 sachets. Advanced nutrition for supportive oncology.">
                 </picture>
             </div>
         </div>
@@ -1412,6 +1424,10 @@
                     Every nutrient had to earn its place. Three years and many iterations
                     later &mdash; we finally had it. <strong><em>The very first of its kind.</em></strong>
                 </p>
+                <a href="our-story.html" class="story-watch-link">
+                    <span class="story-watch-icon" aria-hidden="true"><svg width="12" height="14" viewBox="0 0 18 20" fill="currentColor"><path d="M17 8.27a2 2 0 0 1 0 3.46L3 19.8A2 2 0 0 1 0 18.07V1.93A2 2 0 0 1 3 .2l14 8.07Z"/></svg></span>
+                    Watch the founder&rsquo;s story &nbsp;&rarr;
+                </a>
             </div>
             <div class="story-photo landscape reveal reveal-delay-2" style="background:#ddd6c8;">
                 <img src="images/family.jpg" alt="The Rallis family">

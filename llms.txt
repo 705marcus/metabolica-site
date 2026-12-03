@@ -13,7 +13,7 @@ Anchor line: Feed the patient, not the cancer.
 - [Home](https://www.metabolica.life/): overview, the six clinical pillars, and the founding story.
 - [Science](https://www.metabolica.life/science.html): the metabolic rationale, pathway diagrams, and care-journey use.
 - [Ingredients](https://www.metabolica.life/ingredients.html): every ingredient, its category, and its role.
-- [About](https://www.metabolica.life/about.html): Dr. Steve Rallis and the Rallis family team.
+- [Our Story](https://www.metabolica.life/our-story.html): The founder's story video and transcript, and the three co-founders: Dr. Steve Rallis, Nick Rallis, and Marcus Rallis.
 - [Contact](https://www.metabolica.life/contact.html): practitioner and clinic inquiries.
 - [Join the Waitlist](https://www.metabolica.life/waitlist.html): patient waitlist.
 - [Whitepaper (PDF)](https://www.metabolica.life/downloads/whitepaper.pdf)
