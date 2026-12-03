@@ -16,7 +16,8 @@ Anchor line: Feed the patient, not the cancer.
 - [Our Story](https://www.metabolica.life/our-story.html): The founder's story video and transcript, and the three co-founders: Dr. Steve Rallis, Nick Rallis, and Marcus Rallis.
 - [Contact](https://www.metabolica.life/contact.html): practitioner and clinic inquiries.
 - [Join the Waitlist](https://www.metabolica.life/waitlist.html): patient waitlist.
-- [Whitepaper (PDF)](https://www.metabolica.life/downloads/whitepaper.pdf)
+- [White Paper](https://www.metabolica.life/white-paper.html): Full text of the Metabolica scientific white paper (2026, v2.0) by Dr. Steve Rallis, DC, ND, with figures, tables and 29 references.
+- [White Paper (PDF)](https://www.metabolica.life/downloads/whitepaper.pdf)
 
 ## Common questions this site answers
 - What is a medical food for cancer patients?
