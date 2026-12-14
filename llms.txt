@@ -7,7 +7,7 @@ Anchor line: Feed the patient, not the cancer.
 ## Product
 - Metabolica Medical Food, Vanilla: 14 single serve powder sachets, 43 g each. Naturally sweet with notes of cinnamon.
 - Six coordinated metabolic levers: glucose and IGF-1, ketone energy, glutamine and protein, inflammation and redox, micronutrients, digestion.
-- Currently pre-launch. Patients can join the waitlist; practitioners and clinics can contact the clinical team.
+- Currently pre-launch and available to order through the shop (https://shop.metabolica.life). Practitioners and clinics can contact the clinical team.
 
 ## Pages
 - [Home](https://www.metabolica.life/): overview, the six clinical pillars, and the founding story.
@@ -15,7 +15,7 @@ Anchor line: Feed the patient, not the cancer.
 - [Ingredients](https://www.metabolica.life/ingredients.html): every ingredient, its category, and its role.
 - [Our Story](https://www.metabolica.life/our-story.html): The founder's story video and transcript, and the three co-founders: Dr. Steve Rallis, Nick Rallis, and Marcus Rallis.
 - [Contact](https://www.metabolica.life/contact.html): practitioner and clinic inquiries.
-- [Join the Waitlist](https://www.metabolica.life/waitlist.html): patient waitlist.
+- [Shop](https://shop.metabolica.life): order Metabolica.
 - [White Paper](https://www.metabolica.life/white-paper.html): Full text of the Metabolica scientific white paper (2026, v2.0) by Dr. Steve Rallis, DC, ND, with figures, tables and 29 references.
 - [White Paper (PDF)](https://www.metabolica.life/downloads/whitepaper.pdf)
 
